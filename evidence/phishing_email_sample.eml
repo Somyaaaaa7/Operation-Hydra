@@ -1,0 +1,8 @@
+Return-Path: <security-alert@hdfc-verify-update.co>
+Received: from mail.vps-offshore-99.ru (185.220.101.47)
+Authentication-Results: spf=fail; dkim=none; dmarc=fail (p=REJECT)
+From: "HDFC Bank Security" <alerts@hdfcbank.com>
+Reply-To: <support-desk@hdfc-verify-update.co>
+To: <finance.manager@corporate-target.in>
+Subject: URGENT: Corporate NetBanking KYC Suspended
+Phishing-URL: http://hdfc-secure-login-auth.xyz/verify?uid=88412
